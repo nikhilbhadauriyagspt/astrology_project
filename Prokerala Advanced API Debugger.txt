@@ -1,0 +1,286 @@
+Numerology Full Report Tester
+Fetching all individual endpoints to simulate an "Advanced Report".
+
+Full Name
+Rajeev Kaushik
+Birth Date
+
+15-05-1985
+GENERATE ALL RESPONSES
+Core Numbers
+Life Path
+SUCCESS
+Array
+(
+    [status] => success
+    [format] => json
+    [data] => Array
+        (
+            [status] => ok
+            [data] => Array
+                (
+                    [life_path_number] => Array
+                        (
+                            [name] => Life Path Number
+                            [number] => 7
+                            [description] => The 7 is always looking for answers and trying to find explanations for the unexplained. You are very logical and often come up with solutions when others have given up hope. You are brilliant and know what you are talking about. You like to be alone in a crisis and figure out your problems. You often walk alone and need time, space, and much information to function at your best.
+                        )
+
+                )
+
+        )
+
+)
+Destiny
+SUCCESS
+Array
+(
+    [status] => success
+    [format] => json
+    [data] => Array
+        (
+            [status] => ok
+            [data] => Array
+                (
+                    [destiny_number] => Array
+                        (
+                            [name] => Destiny Number
+                            [number] => 6
+                            [description] => You are a kind and creative person who always puts others first. You are a very responsible and honest person who always tries to help others. You also have a great sense of art and beauty. You have a natural talent for working with children and are very good at counseling and healing. You may sometimes be tempted to acquire beautiful things improperly, but you also can understand and solve other people's problems. Your natural ability to make people feel comfortable and warm makes you an excellent teacher, healer, counselor, social worker, psychologist, artist, designer, gardener, florist, or farmer. You have the caliber to excel in business.
+                        )
+
+                    [name_chart] => Array
+                        (
+                            [first_name] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [character] => R
+                                            [number] => 9
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [character] => A
+                                            [number] => 1
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [character] => J
+                                            [number] => 1
+                                        )
+
+                                    [3] => Array
+                                        (
+                                            [character] => E
+                                            [number] => 5
+                                        )
+
+                                    [4] => Array
+                                        (
+                                            [character] => E
+                                            [number] => 5
+                                        )
+
+                                    [5] => Array
+                                        (
+                                            [character] => V
+                                            [number] => 4
+                                        )
+
+                                )
+
+                            [middle_name] => Array
+                                (
+                                )
+
+                            [last_name] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [character] => K
+                                            [number] => 2
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [character] => A
+                                            [number] => 1
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [character] => U
+                                            [number] => 3
+                                        )
+
+                                    [3] => Array
+                                        (
+                                            [character] => S
+                                            [number] => 1
+                                        )
+
+                                    [4] => Array
+                                        (
+                                            [character] => H
+                                            [number] => 8
+                                        )
+
+                                    [5] => Array
+                                        (
+                                            [character] => I
+                                            [number] => 9
+                                        )
+
+                                    [6] => Array
+                                        (
+                                            [character] => K
+                                            [number] => 2
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+        )
+
+)
+Soul Urge
+ERROR
+Array
+(
+    [status] => error
+    [message] => Parameter is mandatory.
+    [code] => 400
+)
+Personality
+ERROR
+Array
+(
+    [status] => error
+    [message] => Parameter is mandatory.
+    [code] => 400
+)
+Maturity
+ERROR
+Array
+(
+    [status] => error
+    [message] => Parameter is mandatory. Value should be a string in ISO 8601 (YYYY-MM-DDTHH:MM:SSZ) format.  Example: 2004-02-12T15:19:21+05:30.
+    [code] => 400
+)
+Additional Insights
+Birthday Number
+SUCCESS
+Array
+(
+    [status] => success
+    [format] => json
+    [data] => Array
+        (
+            [status] => ok
+            [data] => Array
+                (
+                    [birthday_number] => Array
+                        (
+                            [name] => Birthday Number
+                            [number] => 6
+                            [description] => Family and relationships are essential to you, and you have a talent for resolving disputes between people. You know how to find the middle ground and compromise. You have a strong appreciation for beauty and art. However, you are also very sensitive to criticism, which can profoundly affect you. You are generous and kind, but you must also learn to provide more than just emotional support. Studying and developing your healing skills can bring you great rewards in life.
+                        )
+
+                )
+
+        )
+
+)
+Bridge Number
+ERROR
+Array
+(
+    [status] => error
+    [message] => Parameter is mandatory. Value should be a string in ISO 8601 (YYYY-MM-DDTHH:MM:SSZ) format.  Example: 2004-02-12T15:19:21+05:30.
+    [code] => 400
+)
+Inner Dream
+ERROR
+Array
+(
+    [status] => error
+    [message] => Parameter is mandatory.
+    [code] => 400
+)
+Rational Thought
+ERROR
+Array
+(
+    [status] => error
+    [message] => Parameter is mandatory. Value should be a string in ISO 8601 (YYYY-MM-DDTHH:MM:SSZ) format.  Example: 2004-02-12T15:19:21+05:30.
+    [code] => 400
+)
+Chaldean System
+Chaldean Birth
+SUCCESS
+Array
+(
+    [status] => success
+    [format] => json
+    [data] => Array
+        (
+            [status] => ok
+            [data] => Array
+                (
+                    [birth_number] => Array
+                        (
+                            [name] => Birth Number
+                            [number] => 6
+                            [description] => The day of your birth is a significant part of your Lifepath as it reflects a unique, personal energy. It is like a grand announcement of your arrival into the world, making its importance undeniable. The day's energies are usually single and straightforward when the date falls between the numbers 1 to 9. However, if your birthday has two digits, then the birth number can be found by adding the numbers of the day of your birth. For example, if you were born on the 25th, your birth number would be the sum of 2 and 5, which is 7.
+                        )
+
+                )
+
+        )
+
+)
+Chaldean Life Path
+SUCCESS
+Array
+(
+    [status] => success
+    [format] => json
+    [data] => Array
+        (
+            [status] => ok
+            [data] => Array
+                (
+                    [life_path_number] => Array
+                        (
+                            [name] => Life Path Number
+                            [number] => 2
+                            [description] => The 2 is a very social creature that loves to be in relationships and work in environments where they can interact with others frequently. You are a natural negotiator and excel in calming down tense situations. You are also very kind and loyal to those around you. It would help if you learned to compromise, though, as not everyone is as easygoing as you are.
+                        )
+
+                )
+
+        )
+
+)
+Current Cycles
+Personal Year
+ERROR
+Array
+(
+    [status] => error
+    [message] => Reference year should be an integer.
+    [code] => 400
+)
+Personal Month
+ERROR
+Array
+(
+    [status] => error
+    [message] => Reference year should be an integer.
+    [code] => 400
+)
